@@ -1,0 +1,748 @@
+TransactionID,Date,Category,Amount,PaymentMode
+1,2024-01-01,Rent,15000.0,Net Banking
+2,2024-01-02,Transport,142.34,UPI
+3,2024-01-03,Groceries,664.93,Net Banking
+4,2024-01-04,Groceries,142.17,Cash
+5,2024-01-04,Transport,212.53,Cash
+6,2024-01-04,Dining Out,299.78,Cash
+7,2024-01-05,Utilities,2895.96,Debit Card
+8,2024-01-05,Transport,264.79,UPI
+9,2024-01-05,Subscriptions,185.33,Debit Card
+10,2024-01-05,Savings/Investment,8566.05,Credit Card
+13,2024-01-06,Dining Out,147.17,Debit Card
+11,2024-01-06,Groceries,396.47,Cash
+12,2024-01-06,Transport,282.26,Cash
+14,2024-01-07,Groceries,397.5,Debit Card
+15,2024-01-07,Dining Out,508.56,Cash
+16,2024-01-08,Groceries,602.3,Credit Card
+17,2024-01-08,Dining Out,485.88,Debit Card
+18,2024-01-09,Transport,126.75,Cash
+20,2024-01-10,Transport,65.01,Cash
+19,2024-01-10,Groceries,264.44,Cash
+24,2024-01-11,Healthcare,502.33,Cash
+23,2024-01-11,Dining Out,362.66,UPI
+21,2024-01-11,Groceries,310.93,UPI
+22,2024-01-11,Transport,136.8,Net Banking
+25,2024-01-12,Transport,97.72,Debit Card
+26,2024-01-13,Groceries,254.78,Debit Card
+27,2024-01-14,Transport,77.07,Cash
+28,2024-01-14,Dining Out,554.65,Credit Card
+29,2024-01-14,Healthcare,61.12,Cash
+33,2024-01-16,Healthcare,50.0,Cash
+30,2024-01-16,Transport,181.42,Credit Card
+31,2024-01-16,Dining Out,363.58,Credit Card
+32,2024-01-16,Entertainment,50.0,Credit Card
+37,2024-01-17,Healthcare,154.36,Credit Card
+36,2024-01-17,Entertainment,761.34,Credit Card
+34,2024-01-17,Groceries,432.15,Credit Card
+35,2024-01-17,Transport,150.97,UPI
+38,2024-01-18,Shopping,1775.57,Debit Card
+42,2024-01-19,Healthcare,1818.22,Net Banking
+39,2024-01-19,Groceries,204.33,Cash
+40,2024-01-19,Transport,257.46,Debit Card
+41,2024-01-19,Entertainment,746.93,Cash
+44,2024-01-20,Dining Out,544.67,Credit Card
+45,2024-01-20,Healthcare,707.07,Net Banking
+43,2024-01-20,Groceries,98.18,Cash
+48,2024-01-21,Healthcare,612.51,UPI
+47,2024-01-21,Transport,152.25,Cash
+46,2024-01-21,Groceries,392.58,Net Banking
+49,2024-01-22,Groceries,436.08,Cash
+50,2024-01-23,Dining Out,556.95,UPI
+51,2024-01-24,Groceries,478.53,UPI
+52,2024-01-25,Dining Out,343.17,Debit Card
+53,2024-01-26,Transport,160.89,UPI
+54,2024-01-27,Groceries,560.69,Debit Card
+55,2024-01-27,Transport,10.0,Credit Card
+56,2024-01-27,Dining Out,255.34,Debit Card
+57,2024-01-28,Healthcare,647.4,UPI
+58,2024-01-30,Transport,134.44,Debit Card
+59,2024-01-31,Transport,230.63,Net Banking
+60,2024-01-31,Dining Out,10.0,UPI
+61,2024-01-31,Shopping,3214.85,UPI
+62,2024-01-31,Healthcare,422.74,Cash
+63,2024-02-01,Rent,15000.0,Net Banking
+64,2024-02-01,Groceries,403.26,UPI
+65,2024-02-02,Groceries,257.41,Net Banking
+66,2024-02-02,Transport,280.74,Debit Card
+67,2024-02-02,Dining Out,10.0,Net Banking
+70,2024-02-03,Entertainment,1378.26,UPI
+71,2024-02-03,Healthcare,1289.47,Debit Card
+68,2024-02-03,Groceries,282.57,Debit Card
+69,2024-02-03,Transport,155.1,Debit Card
+72,2024-02-04,Groceries,245.17,UPI
+73,2024-02-05,Utilities,2122.73,Cash
+74,2024-02-05,Subscriptions,186.29,Net Banking
+75,2024-02-05,Savings/Investment,7781.97,UPI
+76,2024-02-06,Transport,163.37,Net Banking
+77,2024-02-06,Healthcare,947.95,Net Banking
+78,2024-02-07,Groceries,351.61,Cash
+79,2024-02-08,Groceries,90.81,Net Banking
+80,2024-02-08,Dining Out,997.12,Credit Card
+81,2024-02-08,Shopping,1112.96,Credit Card
+83,2024-02-09,Dining Out,411.49,Credit Card
+82,2024-02-09,Groceries,178.85,Net Banking
+84,2024-02-10,Groceries,120.94,Debit Card
+85,2024-02-10,Dining Out,765.19,Cash
+86,2024-02-11,Dining Out,753.51,Credit Card
+87,2024-02-12,Groceries,435.34,Debit Card
+88,2024-02-12,Healthcare,788.73,Credit Card
+89,2024-02-13,Shopping,1681.34,Debit Card
+90,2024-02-14,Transport,240.28,Cash
+91,2024-02-15,Groceries,20.0,Net Banking
+92,2024-02-15,Entertainment,536.66,Debit Card
+93,2024-02-15,Healthcare,50.0,Net Banking
+96,2024-02-16,Shopping,390.94,Net Banking
+94,2024-02-16,Groceries,218.66,Credit Card
+95,2024-02-16,Dining Out,383.39,Cash
+97,2024-02-17,Groceries,240.1,Credit Card
+98,2024-02-17,Transport,169.84,Debit Card
+99,2024-02-17,Entertainment,413.08,Cash
+100,2024-02-18,Groceries,220.68,UPI
+101,2024-02-19,Transport,260.34,Net Banking
+102,2024-02-20,Transport,174.11,Net Banking
+105,2024-02-21,Entertainment,583.17,UPI
+106,2024-02-21,Shopping,1735.57,Credit Card
+103,2024-02-21,Groceries,248.05,Debit Card
+104,2024-02-21,Transport,143.46,Credit Card
+107,2024-02-22,Groceries,272.95,Cash
+108,2024-02-23,Groceries,193.69,Credit Card
+109,2024-02-23,Transport,142.37,Debit Card
+110,2024-02-23,Dining Out,556.41,Cash
+111,2024-02-23,Entertainment,940.11,Credit Card
+112,2024-02-24,Transport,110.97,Cash
+113,2024-02-24,Dining Out,277.92,UPI
+114,2024-02-24,Entertainment,546.68,Credit Card
+115,2024-02-25,Dining Out,302.74,Cash
+118,2024-02-26,Dining Out,70.41,Cash
+117,2024-02-26,Transport,154.3,Net Banking
+116,2024-02-26,Groceries,222.1,UPI
+119,2024-02-27,Shopping,1960.92,Credit Card
+120,2024-02-29,Groceries,105.04,UPI
+121,2024-02-29,Transport,273.69,Cash
+122,2024-02-29,Dining Out,709.08,Cash
+123,2024-03-01,Rent,15000.0,Net Banking
+124,2024-03-02,Groceries,598.47,Net Banking
+125,2024-03-02,Transport,327.87,Net Banking
+126,2024-03-02,Shopping,1493.36,Net Banking
+127,2024-03-03,Groceries,544.74,Cash
+128,2024-03-04,Groceries,262.37,Cash
+129,2024-03-05,Groceries,411.32,Cash
+130,2024-03-05,Utilities,2677.03,Cash
+131,2024-03-05,Transport,211.38,UPI
+132,2024-03-05,Healthcare,327.78,UPI
+133,2024-03-05,Subscriptions,177.52,Net Banking
+134,2024-03-05,Savings/Investment,8565.32,Cash
+135,2024-03-06,Groceries,355.2,Cash
+136,2024-03-08,Transport,148.19,UPI
+137,2024-03-09,Transport,137.92,Cash
+138,2024-03-09,Dining Out,368.48,Debit Card
+141,2024-03-10,Shopping,1476.23,Cash
+139,2024-03-10,Transport,17.86,UPI
+140,2024-03-10,Dining Out,687.76,Cash
+142,2024-03-11,Groceries,389.07,UPI
+143,2024-03-11,Transport,101.19,Debit Card
+144,2024-03-11,Dining Out,480.67,Debit Card
+145,2024-03-12,Transport,102.04,Cash
+146,2024-03-12,Dining Out,555.16,Debit Card
+147,2024-03-14,Transport,249.49,Debit Card
+148,2024-03-14,Dining Out,677.84,Cash
+149,2024-03-14,Healthcare,437.46,Credit Card
+152,2024-03-15,Entertainment,842.91,UPI
+151,2024-03-15,Dining Out,231.4,UPI
+150,2024-03-15,Groceries,453.76,Net Banking
+153,2024-03-17,Groceries,324.9,Net Banking
+154,2024-03-17,Transport,116.82,Credit Card
+155,2024-03-18,Groceries,398.04,Credit Card
+156,2024-03-18,Dining Out,10.0,Cash
+157,2024-03-18,Healthcare,1071.86,UPI
+158,2024-03-19,Groceries,393.66,UPI
+159,2024-03-19,Transport,148.45,UPI
+160,2024-03-19,Dining Out,827.92,Debit Card
+161,2024-03-19,Entertainment,610.27,Net Banking
+162,2024-03-20,Dining Out,158.06,UPI
+163,2024-03-21,Transport,320.9,Credit Card
+164,2024-03-22,Groceries,637.96,Cash
+165,2024-03-22,Dining Out,334.78,Cash
+166,2024-03-23,Transport,217.51,Debit Card
+167,2024-03-24,Groceries,385.01,UPI
+168,2024-03-25,Groceries,513.23,Cash
+169,2024-03-25,Transport,45.91,Cash
+170,2024-03-25,Entertainment,74.19,UPI
+172,2024-03-26,Dining Out,334.23,Debit Card
+171,2024-03-26,Groceries,280.65,UPI
+173,2024-03-28,Transport,323.82,Net Banking
+174,2024-03-30,Groceries,313.8,Cash
+175,2024-03-31,Entertainment,359.05,Credit Card
+176,2024-04-01,Rent,15000.0,Net Banking
+177,2024-04-01,Groceries,483.31,Debit Card
+178,2024-04-01,Dining Out,276.85,Debit Card
+180,2024-04-02,Dining Out,561.95,Net Banking
+179,2024-04-02,Transport,126.25,Net Banking
+181,2024-04-02,Healthcare,404.09,Cash
+182,2024-04-03,Dining Out,626.35,Cash
+185,2024-04-05,Subscriptions,209.63,Credit Card
+186,2024-04-05,Savings/Investment,8146.28,Net Banking
+183,2024-04-05,Utilities,2182.03,UPI
+184,2024-04-05,Dining Out,937.64,UPI
+188,2024-04-06,Transport,213.19,UPI
+187,2024-04-06,Groceries,371.03,Net Banking
+189,2024-04-07,Groceries,306.03,UPI
+190,2024-04-07,Dining Out,378.67,Cash
+191,2024-04-08,Groceries,238.46,Debit Card
+192,2024-04-08,Transport,86.79,Net Banking
+193,2024-04-09,Groceries,149.13,UPI
+194,2024-04-09,Transport,258.62,Net Banking
+195,2024-04-09,Dining Out,662.11,Net Banking
+196,2024-04-10,Groceries,452.53,UPI
+197,2024-04-10,Dining Out,186.53,Net Banking
+199,2024-04-11,Dining Out,112.42,Net Banking
+198,2024-04-11,Transport,167.14,Net Banking
+200,2024-04-12,Groceries,325.08,UPI
+201,2024-04-12,Transport,92.98,Net Banking
+202,2024-04-12,Dining Out,528.96,Net Banking
+203,2024-04-13,Groceries,251.89,Debit Card
+204,2024-04-13,Transport,107.85,Net Banking
+205,2024-04-14,Groceries,442.87,Cash
+206,2024-04-14,Transport,153.37,Net Banking
+208,2024-04-15,Transport,84.78,Debit Card
+207,2024-04-15,Groceries,424.74,Credit Card
+209,2024-04-15,Dining Out,291.82,Net Banking
+211,2024-04-16,Dining Out,571.83,Debit Card
+210,2024-04-16,Groceries,333.99,Credit Card
+212,2024-04-17,Transport,130.19,Net Banking
+213,2024-04-17,Dining Out,965.78,Credit Card
+214,2024-04-17,Entertainment,1499.1,Debit Card
+215,2024-04-18,Dining Out,559.92,Net Banking
+216,2024-04-18,Shopping,2920.51,Net Banking
+217,2024-04-19,Transport,147.64,Cash
+218,2024-04-19,Shopping,50.0,Net Banking
+219,2024-04-20,Dining Out,533.32,Cash
+222,2024-04-21,Dining Out,240.12,Net Banking
+223,2024-04-21,Shopping,1923.83,Debit Card
+221,2024-04-21,Transport,191.83,UPI
+220,2024-04-21,Groceries,199.46,Debit Card
+224,2024-04-22,Groceries,375.97,Credit Card
+225,2024-04-22,Transport,131.99,UPI
+226,2024-04-22,Dining Out,831.87,Debit Card
+227,2024-04-23,Groceries,459.78,UPI
+228,2024-04-23,Transport,99.62,Debit Card
+229,2024-04-23,Dining Out,385.69,Credit Card
+230,2024-04-24,Groceries,344.22,Credit Card
+231,2024-04-24,Entertainment,589.09,Cash
+232,2024-04-25,Groceries,189.04,Debit Card
+233,2024-04-25,Dining Out,204.23,Debit Card
+234,2024-04-26,Groceries,201.35,Cash
+235,2024-04-27,Groceries,607.37,Cash
+236,2024-04-27,Transport,98.03,UPI
+237,2024-04-28,Transport,178.48,UPI
+238,2024-04-28,Entertainment,50.0,Debit Card
+239,2024-04-29,Dining Out,293.36,Net Banking
+240,2024-04-29,Entertainment,779.13,Credit Card
+241,2024-04-29,Healthcare,1121.44,Debit Card
+242,2024-04-30,Groceries,349.94,Credit Card
+246,2024-05-01,Entertainment,563.11,UPI
+245,2024-05-01,Transport,103.32,Cash
+243,2024-05-01,Rent,15000.0,Net Banking
+244,2024-05-01,Groceries,292.13,Cash
+247,2024-05-02,Groceries,455.05,Cash
+248,2024-05-02,Transport,162.72,Cash
+249,2024-05-03,Healthcare,1179.03,Credit Card
+250,2024-05-04,Groceries,240.25,Net Banking
+251,2024-05-04,Dining Out,406.0,Cash
+252,2024-05-05,Utilities,3009.62,UPI
+253,2024-05-05,Subscriptions,188.47,Net Banking
+254,2024-05-05,Savings/Investment,7237.49,Cash
+255,2024-05-06,Groceries,351.93,Net Banking
+256,2024-05-06,Dining Out,227.19,Net Banking
+257,2024-05-07,Groceries,214.94,Net Banking
+258,2024-05-08,Groceries,251.37,UPI
+259,2024-05-09,Transport,133.08,UPI
+260,2024-05-09,Dining Out,275.2,UPI
+261,2024-05-10,Groceries,581.92,UPI
+262,2024-05-12,Transport,253.8,Cash
+263,2024-05-12,Healthcare,50.0,Net Banking
+264,2024-05-13,Dining Out,211.58,Credit Card
+265,2024-05-15,Groceries,276.86,Cash
+268,2024-05-16,Dining Out,363.8,Debit Card
+269,2024-05-16,Entertainment,917.62,UPI
+266,2024-05-16,Groceries,226.31,Cash
+267,2024-05-16,Transport,158.09,UPI
+270,2024-05-17,Groceries,633.87,Credit Card
+271,2024-05-17,Dining Out,220.14,Cash
+272,2024-05-18,Groceries,422.2,Net Banking
+273,2024-05-18,Dining Out,185.93,Cash
+274,2024-05-19,Groceries,384.99,Debit Card
+275,2024-05-19,Transport,65.86,Cash
+276,2024-05-20,Transport,281.86,Cash
+277,2024-05-21,Dining Out,427.51,Cash
+279,2024-05-22,Dining Out,174.11,Net Banking
+278,2024-05-22,Groceries,188.96,UPI
+280,2024-05-22,Entertainment,749.71,Credit Card
+281,2024-05-23,Groceries,322.15,Debit Card
+282,2024-05-24,Groceries,226.59,Net Banking
+283,2024-05-24,Transport,12.82,Debit Card
+284,2024-05-24,Shopping,2178.78,Debit Card
+285,2024-05-25,Dining Out,10.0,Cash
+286,2024-05-25,Shopping,472.93,UPI
+287,2024-05-26,Transport,192.44,Cash
+288,2024-05-26,Shopping,386.11,UPI
+289,2024-05-28,Groceries,517.87,Net Banking
+290,2024-05-28,Transport,46.19,Cash
+291,2024-05-29,Groceries,254.27,UPI
+292,2024-05-30,Dining Out,641.13,Net Banking
+293,2024-05-31,Groceries,365.75,Net Banking
+294,2024-05-31,Transport,143.79,Cash
+295,2024-05-31,Shopping,1789.57,Cash
+296,2024-06-01,Rent,15000.0,Net Banking
+297,2024-06-01,Groceries,463.79,Cash
+298,2024-06-01,Transport,82.44,UPI
+299,2024-06-02,Dining Out,365.13,Cash
+300,2024-06-02,Healthcare,153.02,Cash
+301,2024-06-03,Groceries,446.57,Debit Card
+302,2024-06-03,Entertainment,525.67,UPI
+304,2024-06-04,Shopping,1047.05,Credit Card
+303,2024-06-04,Groceries,522.24,UPI
+305,2024-06-05,Groceries,280.16,UPI
+306,2024-06-05,Utilities,2459.33,Debit Card
+307,2024-06-05,Transport,10.0,Net Banking
+308,2024-06-05,Dining Out,767.29,UPI
+309,2024-06-05,Subscriptions,200.52,UPI
+310,2024-06-05,Savings/Investment,7648.49,Credit Card
+311,2024-06-06,Dining Out,397.06,Cash
+312,2024-06-06,Entertainment,280.4,Cash
+315,2024-06-07,Shopping,1133.13,Net Banking
+313,2024-06-07,Groceries,396.59,UPI
+314,2024-06-07,Transport,144.41,Debit Card
+316,2024-06-08,Groceries,203.33,Debit Card
+317,2024-06-08,Transport,167.85,UPI
+318,2024-06-08,Dining Out,766.86,Debit Card
+319,2024-06-08,Entertainment,747.86,Net Banking
+322,2024-06-09,Dining Out,603.89,Cash
+320,2024-06-09,Groceries,299.22,Net Banking
+321,2024-06-09,Transport,164.87,Cash
+323,2024-06-09,Healthcare,462.7,Debit Card
+325,2024-06-10,Entertainment,874.21,Net Banking
+324,2024-06-10,Groceries,395.68,UPI
+327,2024-06-11,Transport,10.0,Cash
+328,2024-06-11,Dining Out,1164.58,Net Banking
+326,2024-06-11,Groceries,215.28,Credit Card
+329,2024-06-13,Transport,138.33,Credit Card
+330,2024-06-13,Dining Out,255.76,Debit Card
+331,2024-06-13,Shopping,1346.11,Cash
+332,2024-06-14,Groceries,282.58,Credit Card
+333,2024-06-14,Transport,104.48,UPI
+334,2024-06-14,Dining Out,429.09,Debit Card
+335,2024-06-15,Dining Out,528.79,UPI
+336,2024-06-17,Groceries,691.86,Credit Card
+337,2024-06-17,Dining Out,432.95,UPI
+338,2024-06-17,Entertainment,875.21,Net Banking
+341,2024-06-18,Shopping,50.0,Credit Card
+339,2024-06-18,Groceries,285.48,Debit Card
+340,2024-06-18,Transport,218.64,Cash
+342,2024-06-19,Groceries,337.37,UPI
+343,2024-06-19,Dining Out,641.45,Credit Card
+344,2024-06-20,Groceries,147.48,Cash
+345,2024-06-20,Dining Out,102.99,Cash
+346,2024-06-21,Groceries,524.83,UPI
+347,2024-06-21,Transport,163.68,Cash
+348,2024-06-21,Dining Out,394.06,Cash
+349,2024-06-21,Healthcare,166.45,UPI
+352,2024-06-22,Dining Out,713.45,Net Banking
+353,2024-06-22,Healthcare,1380.74,Credit Card
+351,2024-06-22,Transport,187.82,Net Banking
+350,2024-06-22,Groceries,375.34,Credit Card
+354,2024-06-23,Groceries,154.19,Cash
+355,2024-06-24,Transport,40.8,Credit Card
+356,2024-06-24,Healthcare,296.92,Credit Card
+357,2024-06-25,Transport,205.35,Debit Card
+358,2024-06-25,Dining Out,770.22,Credit Card
+359,2024-06-27,Groceries,341.84,Cash
+360,2024-06-27,Shopping,448.61,Credit Card
+361,2024-06-28,Transport,106.2,Net Banking
+362,2024-06-29,Transport,162.77,Debit Card
+363,2024-06-29,Dining Out,1033.52,Net Banking
+364,2024-06-30,Groceries,217.15,Cash
+365,2024-06-30,Dining Out,298.63,Credit Card
+366,2024-07-01,Rent,15000.0,Net Banking
+367,2024-07-01,Dining Out,802.87,Debit Card
+368,2024-07-01,Shopping,1326.74,Cash
+370,2024-07-02,Transport,104.7,Debit Card
+369,2024-07-02,Groceries,364.08,Debit Card
+371,2024-07-02,Dining Out,860.07,Cash
+373,2024-07-03,Transport,126.96,Net Banking
+372,2024-07-03,Groceries,551.12,UPI
+375,2024-07-04,Entertainment,495.79,Cash
+374,2024-07-04,Groceries,551.95,UPI
+376,2024-07-05,Groceries,298.74,Net Banking
+377,2024-07-05,Utilities,2343.42,Credit Card
+378,2024-07-05,Transport,124.91,Net Banking
+379,2024-07-05,Dining Out,504.29,Net Banking
+380,2024-07-05,Healthcare,1558.22,Debit Card
+381,2024-07-05,Subscriptions,188.25,UPI
+382,2024-07-05,Savings/Investment,8476.93,UPI
+383,2024-07-06,Transport,218.11,Debit Card
+387,2024-07-07,Healthcare,50.0,Cash
+386,2024-07-07,Entertainment,808.99,Credit Card
+384,2024-07-07,Groceries,600.73,Cash
+385,2024-07-07,Dining Out,251.68,Cash
+388,2024-07-08,Groceries,138.08,Debit Card
+389,2024-07-08,Transport,147.65,Credit Card
+390,2024-07-08,Dining Out,863.76,Cash
+391,2024-07-08,Shopping,2522.62,UPI
+392,2024-07-09,Dining Out,346.04,Credit Card
+396,2024-07-10,Shopping,2035.45,Net Banking
+393,2024-07-10,Groceries,168.93,UPI
+394,2024-07-10,Transport,198.26,Net Banking
+395,2024-07-10,Dining Out,396.22,Net Banking
+397,2024-07-11,Transport,186.28,UPI
+398,2024-07-12,Groceries,371.29,Debit Card
+399,2024-07-13,Groceries,370.09,Debit Card
+400,2024-07-13,Transport,233.6,Debit Card
+401,2024-07-14,Groceries,393.56,Net Banking
+402,2024-07-15,Groceries,387.17,UPI
+403,2024-07-15,Transport,175.12,Cash
+404,2024-07-15,Dining Out,266.14,Net Banking
+405,2024-07-16,Groceries,390.11,Credit Card
+406,2024-07-17,Groceries,387.58,Net Banking
+407,2024-07-17,Transport,254.74,UPI
+408,2024-07-18,Groceries,511.37,Debit Card
+409,2024-07-18,Dining Out,314.85,Cash
+410,2024-07-19,Groceries,228.05,Cash
+411,2024-07-20,Groceries,397.65,Net Banking
+412,2024-07-20,Dining Out,359.68,Net Banking
+413,2024-07-21,Dining Out,356.92,Credit Card
+414,2024-07-21,Shopping,140.52,UPI
+415,2024-07-22,Transport,167.62,UPI
+416,2024-07-22,Dining Out,341.58,Debit Card
+417,2024-07-22,Healthcare,1652.56,UPI
+418,2024-07-23,Groceries,425.86,UPI
+419,2024-07-23,Transport,130.58,Net Banking
+420,2024-07-23,Dining Out,10.0,UPI
+422,2024-07-24,Shopping,101.81,Cash
+421,2024-07-24,Dining Out,299.09,UPI
+423,2024-07-25,Healthcare,363.38,UPI
+424,2024-07-26,Transport,56.19,UPI
+425,2024-07-26,Dining Out,450.93,Debit Card
+426,2024-07-27,Transport,55.67,Debit Card
+427,2024-07-27,Entertainment,573.8,Credit Card
+428,2024-07-27,Healthcare,653.54,UPI
+429,2024-07-28,Transport,10.0,Cash
+430,2024-07-28,Dining Out,403.9,Cash
+431,2024-07-30,Groceries,373.48,Cash
+432,2024-07-30,Dining Out,240.68,Cash
+435,2024-07-31,Healthcare,243.0,Net Banking
+433,2024-07-31,Groceries,413.67,Debit Card
+434,2024-07-31,Entertainment,50.0,Debit Card
+436,2024-08-01,Rent,15000.0,Net Banking
+437,2024-08-02,Groceries,421.17,Cash
+438,2024-08-02,Dining Out,683.32,Cash
+439,2024-08-03,Groceries,472.68,Debit Card
+440,2024-08-03,Healthcare,50.0,Net Banking
+441,2024-08-04,Groceries,160.79,Net Banking
+442,2024-08-04,Shopping,1018.21,Net Banking
+447,2024-08-05,Savings/Investment,8331.56,Credit Card
+446,2024-08-05,Subscriptions,190.95,Debit Card
+445,2024-08-05,Dining Out,81.63,Net Banking
+444,2024-08-05,Utilities,3184.43,Cash
+443,2024-08-05,Groceries,20.0,Net Banking
+448,2024-08-06,Transport,171.74,Debit Card
+449,2024-08-07,Groceries,439.62,Credit Card
+450,2024-08-07,Dining Out,365.69,Net Banking
+451,2024-08-08,Groceries,171.67,Cash
+452,2024-08-08,Transport,199.68,Cash
+453,2024-08-08,Dining Out,433.75,UPI
+454,2024-08-09,Groceries,153.33,Debit Card
+455,2024-08-09,Transport,184.98,Credit Card
+458,2024-08-10,Dining Out,344.02,Credit Card
+456,2024-08-10,Groceries,334.87,Credit Card
+457,2024-08-10,Transport,19.93,Net Banking
+459,2024-08-11,Dining Out,373.05,Debit Card
+460,2024-08-12,Dining Out,242.27,Debit Card
+461,2024-08-14,Groceries,154.14,UPI
+462,2024-08-16,Groceries,647.74,Credit Card
+463,2024-08-16,Dining Out,504.36,UPI
+464,2024-08-16,Entertainment,1155.52,Cash
+465,2024-08-17,Groceries,330.32,Net Banking
+466,2024-08-18,Groceries,359.44,Cash
+468,2024-08-19,Transport,132.91,UPI
+467,2024-08-19,Groceries,327.58,Cash
+469,2024-08-20,Groceries,395.97,UPI
+470,2024-08-21,Dining Out,302.28,Debit Card
+471,2024-08-22,Groceries,338.28,Debit Card
+472,2024-08-22,Transport,195.15,Credit Card
+473,2024-08-22,Dining Out,358.68,Debit Card
+474,2024-08-23,Groceries,197.85,Debit Card
+475,2024-08-23,Transport,52.35,Debit Card
+476,2024-08-24,Transport,236.1,Debit Card
+477,2024-08-24,Dining Out,53.08,Debit Card
+481,2024-08-26,Shopping,1559.99,UPI
+480,2024-08-26,Entertainment,99.88,Credit Card
+479,2024-08-26,Dining Out,170.66,Debit Card
+478,2024-08-26,Groceries,583.87,Debit Card
+482,2024-08-27,Healthcare,1103.2,Net Banking
+483,2024-08-28,Groceries,337.22,Cash
+484,2024-08-28,Dining Out,498.03,Credit Card
+485,2024-08-29,Groceries,538.07,Debit Card
+486,2024-08-29,Dining Out,352.37,Debit Card
+487,2024-08-30,Dining Out,747.25,Credit Card
+488,2024-08-31,Groceries,444.87,Net Banking
+489,2024-08-31,Transport,108.73,Net Banking
+491,2024-09-01,Transport,154.14,Cash
+490,2024-09-01,Rent,15000.0,Net Banking
+492,2024-09-02,Transport,181.36,Credit Card
+493,2024-09-03,Groceries,705.31,Cash
+494,2024-09-03,Transport,160.59,Debit Card
+495,2024-09-03,Dining Out,615.07,Debit Card
+496,2024-09-04,Groceries,307.7,Debit Card
+497,2024-09-04,Transport,173.52,UPI
+498,2024-09-04,Dining Out,788.27,Credit Card
+502,2024-09-05,Subscriptions,194.58,Debit Card
+503,2024-09-05,Savings/Investment,7263.15,Debit Card
+501,2024-09-05,Dining Out,40.67,UPI
+500,2024-09-05,Transport,187.04,Net Banking
+499,2024-09-05,Utilities,2433.86,Credit Card
+504,2024-09-06,Transport,261.9,UPI
+505,2024-09-07,Groceries,155.57,Cash
+506,2024-09-08,Entertainment,50.0,UPI
+507,2024-09-09,Groceries,200.08,Debit Card
+508,2024-09-09,Entertainment,657.18,Net Banking
+509,2024-09-10,Groceries,316.74,Net Banking
+510,2024-09-10,Dining Out,403.54,Cash
+511,2024-09-11,Dining Out,463.35,Net Banking
+512,2024-09-11,Entertainment,257.36,UPI
+513,2024-09-12,Groceries,57.04,UPI
+515,2024-09-14,Shopping,1240.84,Credit Card
+514,2024-09-14,Groceries,72.32,Credit Card
+516,2024-09-15,Groceries,290.02,Net Banking
+517,2024-09-15,Dining Out,488.9,Net Banking
+518,2024-09-16,Transport,26.39,UPI
+519,2024-09-17,Transport,126.89,Net Banking
+520,2024-09-17,Shopping,820.62,UPI
+521,2024-09-18,Groceries,730.93,Credit Card
+522,2024-09-19,Groceries,181.22,Credit Card
+523,2024-09-19,Dining Out,1180.41,UPI
+524,2024-09-19,Healthcare,90.19,Debit Card
+528,2024-09-20,Shopping,650.25,Debit Card
+527,2024-09-20,Dining Out,160.56,Cash
+526,2024-09-20,Transport,143.11,Debit Card
+525,2024-09-20,Groceries,297.76,Credit Card
+529,2024-09-21,Groceries,263.3,Net Banking
+530,2024-09-21,Dining Out,566.83,Net Banking
+531,2024-09-22,Groceries,298.48,Net Banking
+532,2024-09-22,Transport,83.16,Debit Card
+533,2024-09-22,Dining Out,542.39,Cash
+534,2024-09-23,Groceries,144.12,Cash
+535,2024-09-23,Transport,189.42,Cash
+538,2024-09-25,Dining Out,10.0,Debit Card
+537,2024-09-25,Transport,169.43,Net Banking
+536,2024-09-25,Groceries,225.79,Credit Card
+539,2024-09-26,Groceries,366.42,Cash
+540,2024-09-28,Dining Out,427.29,Debit Card
+541,2024-09-28,Healthcare,2527.99,UPI
+542,2024-09-29,Dining Out,796.23,Net Banking
+543,2024-09-30,Groceries,148.59,UPI
+544,2024-09-30,Dining Out,117.99,UPI
+545,2024-10-01,Rent,15000.0,Net Banking
+546,2024-10-01,Groceries,417.71,Debit Card
+547,2024-10-01,Transport,112.79,Net Banking
+548,2024-10-02,Groceries,580.83,Debit Card
+549,2024-10-03,Transport,28.68,Cash
+550,2024-10-03,Shopping,1656.87,Cash
+551,2024-10-04,Groceries,575.01,Cash
+552,2024-10-04,Dining Out,10.0,Debit Card
+553,2024-10-05,Utilities,2090.69,Cash
+554,2024-10-05,Transport,139.15,UPI
+555,2024-10-05,Subscriptions,200.03,Net Banking
+556,2024-10-05,Savings/Investment,8794.36,Debit Card
+557,2024-10-06,Dining Out,135.6,Credit Card
+558,2024-10-07,Shopping,1967.55,Cash
+560,2024-10-08,Dining Out,741.77,UPI
+561,2024-10-08,Healthcare,1810.23,Debit Card
+559,2024-10-08,Transport,192.67,UPI
+562,2024-10-09,Transport,164.0,UPI
+563,2024-10-10,Groceries,445.11,UPI
+564,2024-10-10,Transport,238.56,UPI
+565,2024-10-10,Dining Out,527.91,Cash
+566,2024-10-11,Groceries,454.59,UPI
+567,2024-10-11,Transport,102.86,Net Banking
+568,2024-10-11,Dining Out,414.65,UPI
+569,2024-10-12,Groceries,412.54,Debit Card
+572,2024-10-13,Entertainment,410.81,Cash
+571,2024-10-13,Dining Out,382.14,Net Banking
+570,2024-10-13,Transport,203.86,Net Banking
+573,2024-10-14,Groceries,587.98,UPI
+574,2024-10-14,Dining Out,629.57,Credit Card
+575,2024-10-15,Groceries,507.97,Credit Card
+576,2024-10-15,Transport,291.69,Net Banking
+577,2024-10-15,Dining Out,394.44,Debit Card
+578,2024-10-15,Healthcare,906.71,Debit Card
+579,2024-10-16,Healthcare,1480.49,UPI
+580,2024-10-17,Groceries,410.46,Credit Card
+581,2024-10-17,Dining Out,545.09,Credit Card
+584,2024-10-18,Dining Out,345.77,Credit Card
+583,2024-10-18,Transport,189.75,Net Banking
+582,2024-10-18,Groceries,334.12,UPI
+585,2024-10-19,Groceries,394.64,UPI
+586,2024-10-19,Dining Out,587.76,Debit Card
+587,2024-10-19,Entertainment,2040.09,Credit Card
+588,2024-10-21,Groceries,358.09,Net Banking
+589,2024-10-21,Transport,70.36,UPI
+590,2024-10-22,Transport,127.45,Credit Card
+591,2024-10-23,Groceries,377.96,Credit Card
+592,2024-10-23,Transport,211.02,Net Banking
+593,2024-10-23,Shopping,1600.5,Debit Card
+595,2024-10-24,Healthcare,1025.33,Net Banking
+594,2024-10-24,Transport,133.78,Credit Card
+596,2024-10-25,Groceries,88.49,Credit Card
+597,2024-10-25,Transport,166.49,Debit Card
+598,2024-10-25,Dining Out,342.79,Credit Card
+599,2024-10-25,Entertainment,262.19,Cash
+600,2024-10-26,Transport,161.11,Net Banking
+601,2024-10-27,Groceries,378.24,Cash
+602,2024-10-27,Entertainment,50.0,Credit Card
+603,2024-10-28,Transport,137.65,UPI
+604,2024-10-28,Entertainment,524.5,UPI
+605,2024-10-29,Groceries,279.0,Cash
+606,2024-10-29,Transport,10.0,Credit Card
+607,2024-10-30,Groceries,366.48,UPI
+608,2024-10-31,Shopping,50.0,Cash
+609,2024-11-01,Rent,15000.0,Net Banking
+610,2024-11-01,Groceries,221.08,Cash
+611,2024-11-01,Dining Out,10.0,Debit Card
+612,2024-11-01,Entertainment,1120.25,Credit Card
+613,2024-11-02,Groceries,207.35,Cash
+614,2024-11-02,Transport,196.38,Cash
+615,2024-11-02,Dining Out,531.54,Cash
+616,2024-11-02,Entertainment,197.93,Credit Card
+617,2024-11-02,Shopping,711.91,Credit Card
+619,2024-11-03,Transport,256.36,UPI
+618,2024-11-03,Groceries,571.45,Net Banking
+620,2024-11-04,Transport,50.44,Debit Card
+621,2024-11-04,Entertainment,341.29,Net Banking
+622,2024-11-05,Groceries,452.37,Net Banking
+623,2024-11-05,Utilities,1955.24,Net Banking
+624,2024-11-05,Dining Out,333.98,Net Banking
+625,2024-11-05,Subscriptions,196.81,UPI
+626,2024-11-05,Savings/Investment,7094.1,Debit Card
+627,2024-11-06,Transport,161.5,Debit Card
+628,2024-11-06,Dining Out,477.45,UPI
+630,2024-11-07,Entertainment,739.51,Debit Card
+631,2024-11-07,Shopping,1064.78,Debit Card
+629,2024-11-07,Groceries,299.63,Cash
+632,2024-11-08,Groceries,397.98,Credit Card
+633,2024-11-08,Dining Out,340.14,Credit Card
+634,2024-11-09,Groceries,306.94,UPI
+635,2024-11-09,Dining Out,10.0,UPI
+636,2024-11-10,Entertainment,466.23,Debit Card
+637,2024-11-10,Shopping,230.12,UPI
+638,2024-11-11,Transport,197.64,Net Banking
+639,2024-11-11,Healthcare,223.07,Net Banking
+640,2024-11-12,Groceries,248.49,Net Banking
+641,2024-11-12,Transport,153.91,Credit Card
+642,2024-11-13,Entertainment,1019.4,UPI
+643,2024-11-14,Groceries,161.03,Cash
+644,2024-11-14,Transport,17.65,Debit Card
+645,2024-11-14,Dining Out,224.42,Net Banking
+646,2024-11-15,Groceries,418.89,Credit Card
+647,2024-11-15,Dining Out,337.44,Net Banking
+648,2024-11-16,Groceries,250.69,Cash
+649,2024-11-16,Entertainment,754.04,UPI
+650,2024-11-16,Shopping,1527.56,UPI
+653,2024-11-17,Shopping,50.0,UPI
+651,2024-11-17,Groceries,519.01,Debit Card
+652,2024-11-17,Dining Out,390.72,Debit Card
+655,2024-11-18,Transport,112.47,Cash
+654,2024-11-18,Groceries,380.85,UPI
+656,2024-11-19,Dining Out,658.92,UPI
+657,2024-11-20,Groceries,210.67,Credit Card
+658,2024-11-20,Dining Out,868.2,Credit Card
+659,2024-11-20,Entertainment,614.89,Credit Card
+660,2024-11-21,Groceries,249.41,UPI
+661,2024-11-21,Entertainment,848.23,Cash
+662,2024-11-22,Transport,247.63,Credit Card
+663,2024-11-22,Dining Out,749.12,Credit Card
+664,2024-11-22,Entertainment,826.0,Net Banking
+665,2024-11-23,Shopping,720.22,Cash
+668,2024-11-24,Entertainment,198.54,Cash
+666,2024-11-24,Groceries,311.34,Cash
+667,2024-11-24,Dining Out,515.87,Net Banking
+669,2024-11-25,Transport,111.95,Cash
+670,2024-11-26,Groceries,228.39,Credit Card
+671,2024-11-26,Dining Out,341.97,Net Banking
+672,2024-11-26,Entertainment,1057.27,Net Banking
+673,2024-11-27,Groceries,537.5,Net Banking
+674,2024-11-27,Dining Out,423.56,Cash
+675,2024-11-28,Groceries,396.51,UPI
+676,2024-11-29,Dining Out,72.78,Credit Card
+678,2024-11-30,Shopping,1671.39,UPI
+677,2024-11-30,Transport,217.32,Cash
+679,2024-12-01,Rent,15000.0,Net Banking
+680,2024-12-01,Groceries,296.93,Net Banking
+681,2024-12-01,Shopping,501.72,UPI
+682,2024-12-02,Transport,122.13,Cash
+683,2024-12-02,Dining Out,983.37,Credit Card
+684,2024-12-03,Entertainment,1178.94,UPI
+685,2024-12-03,Shopping,2297.46,UPI
+689,2024-12-04,Entertainment,473.22,Cash
+688,2024-12-04,Dining Out,296.38,Cash
+687,2024-12-04,Transport,190.68,Debit Card
+686,2024-12-04,Groceries,155.91,Net Banking
+690,2024-12-05,Groceries,571.55,UPI
+691,2024-12-05,Utilities,2790.82,Net Banking
+692,2024-12-05,Transport,60.13,Cash
+693,2024-12-05,Shopping,50.0,UPI
+694,2024-12-05,Subscriptions,196.58,Cash
+695,2024-12-05,Savings/Investment,7463.35,Net Banking
+696,2024-12-06,Dining Out,269.37,Cash
+698,2024-12-08,Dining Out,222.75,Credit Card
+699,2024-12-08,Healthcare,1712.37,Net Banking
+697,2024-12-08,Groceries,611.37,Debit Card
+702,2024-12-09,Dining Out,607.49,Debit Card
+700,2024-12-09,Groceries,717.34,UPI
+701,2024-12-09,Transport,103.0,Net Banking
+703,2024-12-10,Groceries,611.1,UPI
+704,2024-12-10,Dining Out,153.99,Net Banking
+705,2024-12-11,Groceries,338.71,UPI
+706,2024-12-11,Transport,247.53,Debit Card
+707,2024-12-11,Dining Out,184.79,Cash
+708,2024-12-12,Groceries,20.0,Cash
+709,2024-12-12,Transport,314.93,Cash
+710,2024-12-12,Dining Out,146.83,Net Banking
+711,2024-12-12,Healthcare,472.6,Debit Card
+714,2024-12-13,Healthcare,476.81,Debit Card
+712,2024-12-13,Groceries,103.1,Credit Card
+713,2024-12-13,Dining Out,10.0,Debit Card
+715,2024-12-14,Groceries,344.57,Cash
+716,2024-12-15,Entertainment,401.24,UPI
+717,2024-12-16,Groceries,179.61,Debit Card
+718,2024-12-16,Healthcare,1129.32,Cash
+719,2024-12-17,Groceries,345.78,Cash
+720,2024-12-17,Dining Out,242.35,UPI
+721,2024-12-17,Entertainment,405.25,Cash
+722,2024-12-18,Dining Out,705.73,UPI
+725,2024-12-19,Shopping,1052.28,Debit Card
+723,2024-12-19,Groceries,380.8,Cash
+724,2024-12-19,Dining Out,632.19,UPI
+726,2024-12-20,Healthcare,553.26,UPI
+727,2024-12-23,Groceries,509.87,Cash
+728,2024-12-23,Transport,115.13,UPI
+729,2024-12-23,Shopping,669.46,UPI
+730,2024-12-24,Transport,107.22,Net Banking
+731,2024-12-24,Dining Out,265.77,Net Banking
+732,2024-12-24,Entertainment,912.98,UPI
+733,2024-12-25,Dining Out,743.74,Net Banking
+734,2024-12-25,Entertainment,589.82,Credit Card
+735,2024-12-26,Transport,267.56,Debit Card
+736,2024-12-26,Dining Out,63.66,Debit Card
+737,2024-12-27,Transport,152.5,Cash
+738,2024-12-27,Dining Out,413.26,Debit Card
+739,2024-12-27,Shopping,2190.53,UPI
+740,2024-12-28,Transport,128.91,Net Banking
+742,2024-12-29,Dining Out,929.84,Debit Card
+743,2024-12-29,Entertainment,176.57,Credit Card
+741,2024-12-29,Groceries,373.09,Debit Card
+745,2024-12-30,Dining Out,415.26,Net Banking
+746,2024-12-30,Healthcare,2068.56,Credit Card
+744,2024-12-30,Transport,121.53,Debit Card
+747,2024-12-31,Entertainment,715.21,Cash
